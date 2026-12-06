@@ -1,0 +1,4 @@
+name: PrayTeamViewAPI
+version: '${version}'
+main: me.praymc.prayteamview.api.PrayTeamViewAPI
+api-version: '1.20'
